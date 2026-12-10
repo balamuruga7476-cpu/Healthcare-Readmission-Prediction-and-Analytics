@@ -1,0 +1,13 @@
+{
+  "model": "Logistic Regression (class-weighted baseline)",
+  "split_strategy": "80/20 patient-grouped holdout",
+  "training_encounters": 81613,
+  "test_encounters": 20153,
+  "accuracy": 0.6289,
+  "precision": 0.5928,
+  "recall": 0.5805,
+  "f1_score": 0.5866,
+  "roc_auc": 0.6749,
+  "positive_class": "Readmitted (<30 or >30 days)",
+  "negative_class": "Not readmitted (NO)"
+}

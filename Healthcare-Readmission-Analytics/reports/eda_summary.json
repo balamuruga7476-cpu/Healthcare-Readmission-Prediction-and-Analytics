@@ -1,0 +1,8 @@
+{
+  "encounters_after_cleaning": 101766,
+  "features_after_cleaning": 43,
+  "readmitted_encounter_count": 46902,
+  "not_readmitted_encounter_count": 54864,
+  "readmitted_encounter_rate_percent": 46.09,
+  "missing_values_remaining": 179028
+}
